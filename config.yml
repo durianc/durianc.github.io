@@ -38,7 +38,7 @@ params:
     profileMode:
           enabled: true
           title: Weiyu Chen
-          subtitle: "MSc student at the University of Hong Kong working on reliable world models for embodied intelligence. My research focuses on causal representation learning, counterfactual dynamics, and vision-language-action (VLA) systems, with broader interests in multimodal AI and knowledge-enhanced large models."
+          subtitle: "MSc student at the University of Hong Kong working on reliable latent world models for embodied and agentic intelligence. My interests include causal representation learning, counterfactual dynamics, vision-language-action systems, multimodal learning, and knowledge-augmented models."
           imageUrl: "picture.jpeg"
           imageWidth: 160
           imageHeight: 160
