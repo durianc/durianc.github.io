@@ -3,21 +3,19 @@ title: "About"
 showToc: false
 ---
 
-I am an **MSc (Eng) student in Robotics and Intelligent Systems at the University of Hong Kong (HKU)**. I received my **BEng in Computer Science and Technology from Fuzhou University**, where I graduated in the top 10% of my cohort and was recognized as an Outstanding Graduate.
+I am an **MSc (Eng) student in Robotics and Intelligent Systems at the University of Hong Kong (HKU)**.
 
-My primary research interest is **reliable world models for embodied intelligence**. I study how **causal representation learning, structured latent dynamics, and counterfactual reasoning** can help predictive models remain reliable under interventions and distribution shifts.
+My research focuses on **reliable latent world models for embodied and agentic intelligence**. I study causal representation learning, structured latent dynamics, state-readout decoupling, and intervention-aware counterfactual prediction, with an emphasis on robustness and interpretability under distribution shifts.
 
-I am also interested in connecting world models with **vision-language-action (VLA) systems** and embodied agents. More broadly, my work has included **multimodal understanding, computer vision, and knowledge-augmented AI systems**.
+My broader interests include **vision-language-action systems, multimodal learning, and knowledge-augmented models**. I am particularly interested in connecting learned representations with structured reasoning to support reliable planning, adaptation, and decision-making.
 
-My industry experience spans **agentic workflows, large-model adaptation, knowledge retrieval, and evaluation**. These experiences have shaped my interest in building AI systems that are not only capable, but also interpretable, testable, and grounded in evidence.
-
-My long-term goal is to develop **causally grounded world models and agentic systems** that can reason about interventions and act reliably in dynamic environments.
+My industry experience centers on **agentic AI and large-model applications**, including multi-agent workflows, model adaptation, retrieval and knowledge engineering, training-data development, and evidence-driven evaluation.
 
 ## Research Interests
 
-- Reliable and causal world models
+- Reliable latent world models
 - Causal representation learning and counterfactual dynamics
-- Embodied AI and intelligent agents
-- Vision-Language-Action (VLA) systems
-- Visual understanding and multimodal AI
-- Agentic systems and knowledge-enhanced large models
+- State-readout decoupling and modular world-model design
+- Embodied and agentic intelligence
+- Vision-Language-Action (VLA) systems and multimodal learning
+- Knowledge-augmented models and structured reasoning
