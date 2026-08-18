@@ -3,50 +3,55 @@ title: "Skills"
 showToc: false
 ---
 
-## Research Areas
+## Research Focus
 
-**Embodied Intelligence** — world models, VLA systems, perception–action integration  
-**Multimodal AI** — vision–language models, visual understanding, multimodal reasoning  
-**LLM-based Agents** — language-driven decision making, intelligent agent systems
+### Reliable Latent World Models
 
----
+- Causal representation learning and structured latent dynamics
+- State-readout decoupling and modular world-model design
+- Intervention-aware counterfactual prediction and evaluation
+- Robustness, interpretability, and generalization under distribution shifts
 
-## Large Model Training & Adaptation
+### Embodied and Agentic Intelligence
 
-**LLM Training** — SFT, LoRA / QLoRA, DPO  
-**Instruction Tuning** — vertical-domain dataset construction  
-**Model Adaptation** — downstream task adaptation, applied LLM systems
+- Vision-language-action systems and perception-reasoning-action integration
+- World models for planning, adaptation, and reliable decision-making
+- Agentic systems that combine learned representations with structured reasoning
 
----
+### Multimodal and Knowledge-Augmented Learning
 
-## Knowledge-Augmented Systems
-
-**Retrieval-Augmented Generation (RAG)**  
-**Vector Databases** — Qdrant  
-**Knowledge Graphs** — Neo4j  
-**Information Extraction** — entity recognition, structured knowledge retrieval
+- Visual understanding, cross-modal fusion, and multimodal representation learning
+- Knowledge-enhanced language models and domain-specific information extraction
+- Unsupervised and weakly supervised learning for structured prediction
 
 ---
 
-## Agents & AI Workflows
+## Agentic AI Systems
 
-**Prompt Engineering**  
-**Tool Calling & Agents**  
-**Workflow Orchestration** — Coze, Langflow  
-**Retrieval Pipelines**
-
----
-
-## Data Engineering for LLMs
-
-**Large-scale Data Processing** — dialogue logs, ticket datasets  
-**Dataset Construction** — cleaning, synthesis, instruction datasets  
-**Data Pipelines** — training data generation workflows
+- Multi-agent workflow design, including task decomposition, role coordination, and structured handoffs
+- Tool use, shared state, reusable memory, and human-in-the-loop feedback
+- Evidence-driven iteration, experiment-based evaluation, and validation of agent outputs
 
 ---
 
-## Multimodal & Applied AI Systems
+## Large Model Adaptation and Data
 
-**Multimodal Models** — EEG–speech fusion, vision-language applications  
-**Computer Vision Systems** — image retrieval, video-based identity recognition  
-**Recommendation Systems** — graph-based collaborative filtering
+- Supervised fine-tuning and parameter-efficient adaptation, including SFT and LoRA / QLoRA
+- Preference alignment and comparative evaluation, including DPO-style methods
+- Dataset cleaning, synthesis, instruction construction, quality control, and training-data evaluation
+
+---
+
+## Retrieval and Knowledge Engineering
+
+- Retrieval-augmented generation, vector retrieval, knowledge graphs, and hybrid semantic-relational retrieval
+- Information extraction, named entity recognition, and hierarchical knowledge organization
+- Building interpretable knowledge resources from unstructured domain data
+
+---
+
+## Data Analysis and Applied Machine Learning
+
+- Behavioral feature exploration, cohort analysis, and experiment-based effect evaluation
+- Computer vision, image captioning, and content-based image retrieval
+- Multimodal fusion and graph-based recommendation systems

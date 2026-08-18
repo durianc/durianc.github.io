@@ -2,9 +2,22 @@
 title: "Publications & Academic Service"
 showToc: false
 ---
-My research explores **embodied intelligence and multimodal large models**, with a focus on integrating **perception, reasoning, and action** for intelligent agents. My work spans **causal world models, vision-language-action systems, and knowledge-enhanced large models**.
+My research focuses on **reliable world models for embodied intelligence**, particularly **causal representation learning, structured latent dynamics, and counterfactual reasoning**. I also work on **vision-language-action systems, multimodal AI, and knowledge-enhanced large models**.
 
 ## Publications
+
+### [CausalVAE as a Plug-in for World Models: Towards Reliable Counterfactual Dynamics](https://arxiv.org/abs/2604.07712)
+Ziyi Ding, Xianxin Lai, **Weiyu Chen**, Xiao-Ping Zhang, and Jiayu Chen
+
+*The European Conference on Computer Vision (ECCV), 2026 — Accepted*
+
+- Introduced **CausalVAE**, a plug-in structural module that adds causal organization to the latent dynamics of diverse world-model backbones.
+- Preserved competitive factual prediction while improving **intervention-aware counterfactual retrieval**, supporting robustness under interventions and distribution shifts.
+- Learned interpretable latent dependencies that recover meaningful first-order physical interaction patterns.
+
+[arXiv](https://arxiv.org/abs/2604.07712)
+
+---
 
 ### Masked Theme-Specific Named Entity Recognition Assisted with Large Language Models
 **Weiyu Chen**, et al.  
@@ -19,10 +32,12 @@ DOI: https://doi.org/10.1109/ICOCO62848.2024.10928264
 
 ---
 
-## Preprints / Under Review
+## Preprints
 
-### Causal Representation Learning for World Models  
-Manuscript under review at a **top-tier computer vision conference**.
+### [State–Readout Decoupling for Latent World Models](https://agentic-intelligence-lab.org/files/SRD.pdf)
+Xianxin Lai, Ziyi Ding, **Weiyu Chen**, Xiao-Ping Zhang, and Jiayu Chen
+
+*Preprint*
 
 ---
 

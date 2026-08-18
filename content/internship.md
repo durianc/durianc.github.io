@@ -5,23 +5,36 @@ showToc: false
 
 ## Industry Experience
 
-### AI Engineer (NLP Intern)  
-**Huawei Technologies**  
-Jun 2025 – Jul 2025
+The descriptions below summarize my technical contributions at a general level. Confidential business, operational, and location-specific details are intentionally omitted.
 
-- Worked on **large-model-driven conversational AI systems** for enterprise technical support scenarios.  
-- Built **instruction-tuning datasets** from large-scale real-world ticket and dialogue logs to support supervised fine-tuning of large language models.  
-- Designed pipelines for extracting structured relationships between **problem descriptions, symptoms, and root causes** from unstructured technical records.  
-- Developed a method for constructing **interpretable diagnostic trees**, enabling better reasoning transparency and knowledge reuse in LLM-based systems.  
-- Contributed technical documentation summarizing approaches for **root-cause extraction and knowledge structuring**, helping transform scattered operational knowledge into structured assets.
+### Agentic AI and Large Model Applications Intern
+**Ant Group**
+
+Jun 2026 - Present
+
+- Contribute to **agentic analysis workflows** that turn heterogeneous behavioral and experimental data into testable hypotheses and iterative evaluations.
+- Develop coordinated-agent workflows with **structured handoffs, shared state, reusable memory, and human feedback** to improve the consistency of complex analytical tasks.
+- Build general evaluation procedures for comparing candidate factors across cohorts and experiments, supporting evidence-based prioritization and validation.
+
+---
+
+### AI Engineer (NLP) Intern
+**Huawei Technologies**
+
+Jun 2025 - Jul 2025
+
+- Worked on **knowledge-augmented language-model applications** for enterprise support scenarios.
+- Developed data-processing and validation workflows that convert unstructured technical records into higher-quality training and retrieval resources.
+- Organized domain knowledge into interpretable structures and combined semantic and relational retrieval to improve evidence recall and explanation quality.
+- Documented reusable approaches for structured knowledge construction and model-assisted reasoning.
 
 ---
 
 ### AI Development Engineer Intern  
 **ICT Technology Company**  
-Jul 2024 – Oct 2024
 
-- Developed **domain-specific question–answering datasets** for enterprise knowledge systems using a semi-automatic pipeline combining template prompts, automated generation, and human verification.  
-- Produced **2000+ high-quality QA samples** to improve coverage and accuracy of domain QA models.  
-- Participated in experiments on **LLM fine-tuning and alignment**, including SFT, LoRA-based efficient tuning, and preference optimization techniques.  
-- Explored **retrieval-augmented generation (RAG)** pipelines using vector databases and structured knowledge retrieval for domain question answering.
+Jul 2024 - Oct 2024
+
+- Developed domain-specific question-answering data through a workflow combining automated generation and human verification.
+- Participated in experiments on efficient model adaptation and retrieval-augmented question answering.
+- Explored semantic retrieval and structured knowledge organization for domain knowledge systems.

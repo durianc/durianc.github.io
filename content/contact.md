@@ -3,5 +3,6 @@ title: "Contact"
 showToc: false
 ---
 
-Email  
+For academic and research-related inquiries:
+
 chenwy_cs [at] outlook [dot] com
