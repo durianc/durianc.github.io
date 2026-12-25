@@ -4,7 +4,7 @@ showToc: false
 ---
 I study how AI systems can predict what will happen as they act and use those predictions to plan. My earlier work explored how language models can find useful information in specialized documents.
 
-## Publications and Preprints
+## Publications
 
 ### CausalVAE as a Plug-in for World Models: Towards Reliable Counterfactual Dynamics
 Z. Ding, X. Lai, **W. Chen**, et al.
@@ -22,7 +22,7 @@ What would happen if we changed part of a scene, such as the position of an obje
 ### State–Readout Decoupling for Latent World Models
 X. Lai, Z. Ding, **W. Chen**, et al.
 
-*Preprint*
+*AAAI Conference on Artificial Intelligence (AAAI), 2027 — Accepted*
 
 When a world model plans several actions ahead, an error in an early prediction can affect every later step. This work lets the model update its internal state separately from the predictions it sends to the planner. In visual tasks where an agent had to reach a goal, this approach improved success in seven of eight settings and ran faster on average.
 

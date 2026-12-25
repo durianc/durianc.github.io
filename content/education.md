@@ -6,7 +6,7 @@ showToc: false
 ## The University of Hong Kong (HKU)
 **MSc (Eng) in Robotics and Intelligent Systems**
 
-2025–2026 (expected)
+2025–2026
 
 - Current focus: **reliable world models, causal representation learning, and embodied intelligence**.
 - Broader interests include **counterfactual dynamics, multimodal understanding, and vision-language-action systems**.
