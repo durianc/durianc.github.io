@@ -1,0 +1,30 @@
+{{- with site.Params.profileMode }}
+<div class="profile-home">
+    <section class="profile-hero" aria-labelledby="profile-name">
+        {{- with .imageUrl }}
+        <img class="profile-photo" src="{{ . | relURL }}" alt="" width="{{ site.Params.profileMode.imageWidth }}" height="{{ site.Params.profileMode.imageHeight }}" fetchpriority="high">
+        {{- end }}
+        <div class="profile-intro">
+            <div class="profile-name-row">
+                <h1 id="profile-name">{{ .title | default site.Title }}</h1>
+                {{- partial "social_icons.html" (dict) }}
+            </div>
+            {{- with .topics }}
+                {{- partial "topic-tags.html" . }}
+            {{- end }}
+            {{- with .subtitle }}
+                <p>{{ . | markdownify }}</p>
+            {{- end }}
+        </div>
+    </section>
+    {{- with .buttons }}
+    <nav aria-label="Explore the site">
+        <ul class="profile-links">
+            {{- range . }}
+            <li><a href="{{ .url | relURL }}">{{ .name }} <span aria-hidden="true">&rarr;</span></a></li>
+            {{- end }}
+        </ul>
+    </nav>
+    {{- end }}
+</div>
+{{- end }}

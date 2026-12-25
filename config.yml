@@ -1,5 +1,5 @@
 baseURL: "https://durianc.github.io/"
-title: Weiyu Chen
+title: "W. Chen"
 theme: PaperMod
 
 enableInlineShortcodes: true
@@ -12,8 +12,8 @@ taxonomies:
 
 
 params:
-    description: "This website hosts Weiyu Chen's education information, research projects, papers, intern experiences, skills, and interests."
-    author: Weiyu Chen
+    description: "W. Chen is interested in AI agent systems, automated evaluation, and language model post-training."
+    author: "W. Chen"
     # googleAnalyticsID: "G-XXXXX"
     DateFormat: "January 2006"
     defaultTheme: light
@@ -37,36 +37,32 @@ params:
     math: true
     profileMode:
           enabled: true
-          title: Weiyu Chen
-          subtitle: "MSc student at the University of Hong Kong working on reliable latent world models for embodied and agentic intelligence. My interests include causal representation learning, counterfactual dynamics, vision-language-action systems, multimodal learning, and knowledge-augmented models."
+          title: "W. Chen"
+          subtitle: "I study how AI agents can run workflows autonomously and improve using feedback from their own runs."
+          topics:
+            - Agent Systems
+            - Automated Evaluation
+            - Language Model Post-Training
           imageUrl: "picture.jpeg"
           imageWidth: 160
           imageHeight: 160
           buttons:
-            - name: About
-              url: about/
-            - name: Education
-              url: education/
+            - name: Experience
+              url: internship/
             - name: Publications
               url: publications/
-            - name: Projects
-              url: projects/
-            - name: Internship
-              url: internship/
             - name: Skills
               url: skills/
+            - name: Projects
+              url: projects/
+            - name: Education
+              url: education/
+            - name: About
+              url: about/
 
     socialIcons:
           - name: Email
             url: contact/
-          - name: Google Scholar
-            url: https://scholar.google.com/citations?user=9Aq6J7IAAAAJ
-
-          - name: ORCID
-            url: https://orcid.org/0009-0002-5245-762X
-
-          - name: OpenReview
-            url: https://openreview.net/profile?id=%7EWeiyu_Chen4
 
     assets:
         disableScrollBarStyle: true
@@ -74,7 +70,7 @@ params:
         hiddenInList: false
         hiddenInSingle: true
     label:
-      text: "Weiyu Chen"
+      text: "W. Chen"
       icon: favicon.ico
       iconHeight: 18
 

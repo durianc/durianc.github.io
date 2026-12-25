@@ -3,38 +3,30 @@ title: "Experience"
 showToc: false
 ---
 
-## Industry Experience
+## Agentic AI and Large Model Applications
+**Ant Group** · 2026–Present
 
-The descriptions below summarize my technical contributions at a general level. Confidential business, operational, and location-specific details are intentionally omitted.
+- Build **AI agent systems** and develop **multi-agent workflows**.
+- Develop **agent tracing** and **automated evaluation** workflows.
 
-### Agentic AI and Large Model Applications Intern
-**Ant Group**
-
-Jun 2026 - Present
-
-- Contribute to **agentic analysis workflows** that turn heterogeneous behavioral and experimental data into testable hypotheses and iterative evaluations.
-- Develop coordinated-agent workflows with **structured handoffs, shared state, reusable memory, and human feedback** to improve the consistency of complex analytical tasks.
-- Build general evaluation procedures for comparing candidate factors across cohorts and experiments, supporting evidence-based prioritization and validation.
+{{< topics "Multi-Agent Systems" "Agent Tracing" "Automated Evaluation" >}}
 
 ---
 
-### AI Engineer (NLP) Intern
-**Huawei Technologies**
+## AI Engineer (NLP) Intern
+**Huawei Technologies** · 2025
 
-Jun 2025 - Jul 2025
+- Built and validated **instruction datasets** for supervised fine-tuning (SFT).
+- Worked on **knowledge bases** and **retrieval-augmented generation (RAG)**.
 
-- Worked on **knowledge-augmented language-model applications** for enterprise support scenarios.
-- Developed data-processing and validation workflows that convert unstructured technical records into higher-quality training and retrieval resources.
-- Organized domain knowledge into interpretable structures and combined semantic and relational retrieval to improve evidence recall and explanation quality.
-- Documented reusable approaches for structured knowledge construction and model-assisted reasoning.
+{{< topics "Fine-Tuning Data" "Knowledge Engineering" "RAG" >}}
 
 ---
 
-### AI Development Engineer Intern  
-**ICT Technology Company**  
+## AI Development Engineer Intern
+**ICT Technology Company** · 2024
 
-Jul 2024 - Oct 2024
+- Prepared and reviewed **training datasets** for language models.
+- Ran experiments on **model adaptation** and **semantic retrieval**.
 
-- Developed domain-specific question-answering data through a workflow combining automated generation and human verification.
-- Participated in experiments on efficient model adaptation and retrieval-augmented question answering.
-- Explored semantic retrieval and structured knowledge organization for domain knowledge systems.
+{{< topics "Training Data" "Model Adaptation" "Semantic Retrieval" >}}

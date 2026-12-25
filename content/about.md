@@ -3,10 +3,8 @@ title: "About"
 showToc: false
 ---
 
-I am an **MSc (Eng) student in Robotics and Intelligent Systems at the University of Hong Kong (HKU)**.
+I’m interested in **AI agent systems, agent evaluation, and language model post-training**. I want to work on agents that can run workflows autonomously, use tools, and learn from their own runs. I’m especially interested in using execution traces and automated evaluations to identify failures, improve workflows, and build datasets for post-training.
 
-My research focuses on **reliable latent world models for embodied and agentic intelligence**. I study causal representation learning, structured latent dynamics, state-readout decoupling, and intervention-aware counterfactual prediction, with an emphasis on robustness and interpretability under distribution shifts.
+During my internships, I worked on **multi-agent workflows, agent tracing, and automated evaluation**. I also prepared datasets for supervised fine-tuning and worked on retrieval-augmented generation (RAG).
 
-My broader interests include **vision-language-action systems, multimodal learning, and knowledge-augmented models**. I am particularly interested in connecting learned representations with structured reasoning to support reliable planning, adaptation, and decision-making.
-
-My industry experience centers on **agentic AI and large-model applications**, including multi-agent workflows, model adaptation, retrieval and knowledge engineering, training-data development, and evidence-driven evaluation.
+I am an **MSc (Eng) student in Robotics and Intelligent Systems at the University of Hong Kong (HKU)**. My research explores how world models can predict what happens when actions or conditions change, and how those predictions can support planning over several steps.

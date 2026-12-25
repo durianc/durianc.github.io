@@ -6,7 +6,7 @@ showToc: false
 ## The University of Hong Kong (HKU)
 **MSc (Eng) in Robotics and Intelligent Systems**
 
-Sep 2025 - Expected Dec 2026
+2025–2026 (expected)
 
 - Current focus: **reliable world models, causal representation learning, and embodied intelligence**.
 - Broader interests include **counterfactual dynamics, multimodal understanding, and vision-language-action systems**.
@@ -16,7 +16,7 @@ Sep 2025 - Expected Dec 2026
 ## Fuzhou University
 **BEng in Computer Science and Technology**
 
-Sep 2021 - Jun 2025
+2021–2025
 
 - Graduated in the **top 10%** of the cohort.
 - Recognized as an **Outstanding Graduate**.
